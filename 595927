@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071713">
+<title>BEEPAY | Payments. Rewards. Community.</title>
+<meta name="description" content="BEEPAY community-focused digital asset project.">
+<style>
+:root{--bg:#071713;--panel:#10251e;--line:#294a3b;--text:#f2fff7;--muted:#a8c5b5;--mint:#75f0b0;--lime:#c7ff72}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 8%,#174c37 0,transparent 34%),radial-gradient(ellipse at 8% 48%,#12362c 0,transparent 34%),var(--bg);color:var(--text);font-family:system-ui,Arial,sans-serif;line-height:1.6}
+.wrap{width:min(1100px,calc(100% - 40px));margin:auto}nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{font-size:1.4rem;font-weight:950;letter-spacing:.12em}.brand span{color:var(--mint)}.links{display:flex;gap:24px;color:var(--muted)}a{color:inherit;text-decoration:none}.links a:hover{color:var(--mint)}
+.hero{padding:88px 0 72px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.eyebrow{display:inline-block;border:1px solid #4b9c76;border-radius:99px;padding:6px 12px;color:var(--mint);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(3.5rem,9vw,6.5rem);line-height:.95;letter-spacing:-.075em;margin:22px 0 12px}h1 span{background:linear-gradient(100deg,#fff,#75f0b0 55%,#c7ff72);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:clamp(1.05rem,2vw,1.35rem);font-weight:800;color:#d8ffea}.lead,.sub{color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 18px;border-radius:12px;border:1px solid var(--line);font-weight:750}.primary{background:linear-gradient(100deg,var(--mint),var(--lime));color:#071713;border:0}.secondary{background:#ffffff08}
+.visual{min-height:350px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#183b2a,#10251e);display:grid;place-items:center;position:relative;overflow:hidden}.coin{width:230px;height:230px;border-radius:50%;background:radial-gradient(circle at 30% 22%,#f4fff8,#a4ffd0 14%,#36c77e 46%,#11613f 78%);box-shadow:inset -20px -24px 38px #064329aa,inset 12px 12px 28px #ffffff99,0 0 75px #68ffad55;border:5px solid #b9ffda;display:grid;place-items:center;transform:rotate(-8deg)}.coin b{font-size:4rem;color:#073c28;letter-spacing:-.1em}.visual small{position:absolute;bottom:20px;color:#b1d4c0;letter-spacing:.15em;text-transform:uppercase}
+section.content{padding:65px 0}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:0 0 12px;letter-spacing:-.04em}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.card{background:linear-gradient(145deg,#173326,#10251e);border:1px solid var(--line);border-radius:18px;padding:24px}.num{font-size:2.3rem;font-weight:950;color:var(--mint)}.card h3{margin:8px 0}.card p{margin:0;color:var(--muted)}.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.note{border-left:3px solid var(--mint);padding:16px 18px;background:#75f0b00d;color:var(--muted);border-radius:0 12px 12px 0;margin-top:22px}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted)}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:60px 0 42px}.visual{min-height:280px}.coin{width:185px;height:185px}.coin b{font-size:3.2rem}.grid,.split{grid-template-columns:1fr}.links{gap:12px;font-size:.85rem}}
+@media(max-width:430px){nav{height:auto;padding:18px 0;align-items:flex-start;gap:12px;flex-direction:column}.links{flex-wrap:wrap}}
+</style></head><body>
+<header class="wrap"><nav><a class="brand" href="#">BEE<span>PAY</span></a><div class="links"><a href="#about">About</a><a href="#features">Features</a><a href="#token">Token</a></div></nav></header>
+<main>
+<section class="wrap hero"><div><div class="eyebrow">A community-driven crypto concept</div><h1><span>BEEPAY</span></h1><p class="tag">PAYMENTS. REWARDS. COMMUNITY.</p><p class="lead">A fresh digital-asset concept focused on bringing community participation and reward possibilities into one simple ecosystem. Follow the project as its features and token details take shape.</p><div class="actions"><a class="btn primary" href="#features">Explore BEEPAY</a><a class="btn secondary" href="#about">Discover the Project</a></div></div>
+<div class="visual" aria-label="Glossy green digital coin bearing BP initials"><div class="coin"><b>BP</b></div><small>Digital value · Community powered</small></div></section>
+<section class="wrap content" id="about"><h2>A simple idea. A connected community.</h2><p class="sub">BEEPAY is presented as a community-focused crypto project concept. Its identity brings together digital payments, participation, and a transparent approach to project development.</p><div class="grid">
+<article class="card"><div class="num">01</div><h3>Digital Payments</h3><p>A project concept built around the evolving world of digital assets and on-chain transactions.</p></article>
+<article class="card"><div class="num">02</div><h3>Community First</h3><p>Designed to put clear communication and community participation at the center of the project.</p></article>
+<article class="card"><div class="num">03</div><h3>Reward Potential</h3><p>Reward features can be described here once the exact mechanism and smart-contract rules are confirmed.</p></article>
+</div></section>
+<section class="wrap content" id="features"><h2>Explore the ecosystem.</h2><p class="sub">The project's final utilities and reward model should be published with verifiable details, rather than promises that have not yet been implemented.</p><div class="split">
+<div class="card"><div class="num">BEEPAY</div><h3>Project vision</h3><p>Build a recognizable community-led token identity around digital value and participation.</p></div>
+<div class="card"><h3>Rewards & distribution</h3><p>Reward percentage, eligible wallets, distribution timing, and fee rules: details to be confirmed and linked to the deployed smart contract.</p></div>
+</div></section>
+<section class="wrap content" id="token"><h2>Token information</h2><p class="sub">Official token details will be added here after launch and verification.</p><div class="grid">
+<article class="card"><h3>Network</h3><p>To be announced</p></article><article class="card"><h3>Contract address</h3><p>Not yet provided</p></article><article class="card"><h3>Official links</h3><p>Community links coming soon</p></article>
+</div><p class="note">This is an informational project page, not an offer or recommendation to buy a token. No reward rate, payment functionality, or return is represented as live or guaranteed. Add only details that match the actual token contract and project implementation.</p></section>
+</main><footer><div class="wrap foot"><strong>BEEPAY · PAYMENTS. REWARDS. COMMUNITY.</strong><span>© <span id="year"></span> BEEPAY. All rights reserved.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
